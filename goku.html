@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragon Ball Z - A Saga dos Guerreiros Z</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #ff6600; /* Laranja Goku */
+            color: #ffffff;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #003399; /* Azul do kimono */
+            text-align: center;
+            padding: 2rem 1rem;
+            border-bottom: 5px solid #ffcc00; /* Amarelo Esfera/Super Saiyajin */
+        }
+        header h1 {
+            font-size: 2.8rem;
+            color: #ffcc00;
+            text-shadow: 2px 2px #000000;
+            margin-bottom: 0.5rem;
+        }
+        nav {
+            background-color: #002266;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            padding: 10px;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: #ffcc00;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+        nav a:hover {
+            background-color: #ff6600;
+            color: #ffffff;
+        }
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+        .saga-card {
+            background-color: #002266;
+            border: 3px solid #ffcc00;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+        .saga-card h2 {
+            color: #ffcc00;
+            border-bottom: 2px solid #ff6600;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+        .saga-card img {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin: 15px 0;
+            border: 2px solid #ffffff;
+        }
+        footer {
+            background-color: #001133;
+            text-align: center;
+            padding: 1.5rem;
+            border-top: 5px solid #ffcc00;
+            color: #cccccc;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Dragon Ball Z</h1>
+        <p>A História Lendária de Son Goku e os Guerreiros Z</p>
+    </header>
+
+    <nav>
+        <a href="#sayajins">Saga Sayajins</a>
+        <a href="#frieza">Saga Frieza</a>
+        <a href="#cell">Saga Cell</a>
+        <a href="#majin-boo">Saga Majin Boo</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- Saga Saiyajins -->
+        <article id="sayajins" class="saga-card">
+            <h2>Saga dos Saiyajins</h2>
+            <p>A história de Dragon Ball Z começa com a chegada de Raditz à Terra, revelando que Goku pertence a uma raça de guerreiros alienígenas chamada Saiyajins. Para proteger a Terra e seu filho Gohan, Goku se une ao seu antigo rival Piccolo. Após sacrifícios e um árduo treinamento no outro mundo, Goku retorna a tempo de combater o Príncipe dos Saiyajins, Vegeta, em uma batalha épica.</p>
+            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?q=80&w=800" alt="Ilustração representando energia e batalhas espaciais">
+        </article>
+
+        <!-- Saga Frieza -->
+        <article id="frieza" class="saga-card">
+            <h2>Saga de Frieza</h2>
+            <p>Com as Esferas do Dragão da Terra destruídas, os sobreviventes viajam até o planeta Namekusei para usar as esferas originais. Lá, eles enfrentam as forças do imperador do universo, Frieza. É durante o confronto final contra Frieza que Goku alcança uma lenda antiga, transformando-se no lendário Super Saiyajin pela primeira vez.</p>
+            <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b675?q=80&w=800" alt="Ilustração de explosão de poder dourado">
+        </article>
+
+        <!-- Saga Cell -->
+        <article id="cell" class="saga-card">
+            <h2>Saga dos Androides e Cell</h2>
+            <p>Um jovem do futuro chamado Trunks viaja no tempo para alertar sobre a chegada de seres artificiais criados pelo Dr. Gero. O verdadeiro perigo surge com Cell, um bio-androide que busca alcançar sua forma perfeita absorvendo os Androides 17 e 18. O destino do planeta é decidido nos "Jogos de Cell", onde Gohan desperta um poder oculto devastador.</p>
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=800" alt="Ilustração com raios e relâmpagos azuis">
+        </article>
+
+        <!-- Saga Majin Boo -->
+        <article id="majin-boo" class="saga-card">
+            <h2>Saga de Majin Boo</h2>
+            <p>Anos de paz são interrompidos pelo mago Babidi, que desperta a criatura ancestral Majin Boo. A ameaça escala rapidamente, forçando os guerreiros a utilizarem novas técnicas, como a fusão e o nível de Super Saiyajin 3. A batalha final ocorre no planeta dos Kaioshins, onde Goku utiliza a Genki Dama acumulada com a energia de toda a humanidade para salvar o universo.</p>
+            <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?q=80&w=800" alt="Ilustração de esfera de energia luminosa">
+        </article>
+
+    </div>
+
+    <footer>
+        <p>Dragon Ball Z &copy; Akira Toriyama / Toei Animation. Página criada para fins demonstrativos.</p>
+    </footer>
+
+</body>
+</html>
